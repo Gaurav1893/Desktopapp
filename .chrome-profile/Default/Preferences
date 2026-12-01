@@ -1,0 +1,661 @@
+{
+  "NewTabPage": {
+    "PrevNavigationTime": "13416655271974853"
+  },
+  "accessibility": {
+    "captions": {
+      "headless_caption_enabled": false
+    }
+  },
+  "account_tracker_service_last_update": "13416655266073824",
+  "aim_eligibility_service": {
+    "aim_eligibility_response": "CAEQARgAIAAwATquAQocCgEEEgIBAhoFCAQSAQEiBAgBEAoiBAgCEAo4CiIaCAESDFVwbG9hZCBpbWFnZRoECAEQCiICCF0iGQgCEgtVcGxvYWQgZmlsZRoECAIQCiICCFwqQAgEGg1DcmVhdGUgSW1hZ2VzIgZJbWFnZXMqE0Rlc2NyaWJlIHlvdXIgaW1hZ2UyBQgEEgEBOgkKBGltZ24SATE6BwoFVG9vbHNKDEFzayBhbnl0aGluZ0INCgkKA3VkbRICNTAQAUgB"
+  },
+  "alternate_error_pages": {
+    "backup": true
+  },
+  "announcement_notification_service_first_run_time": "13416655265934435",
+  "apps": {
+    "shortcuts_arch": "",
+    "shortcuts_version": 1
+  },
+  "autocomplete": {
+    "retention_policy_last_version": 145
+  },
+  "autofill": {
+    "last_version_deduped": 145
+  },
+  "bookmark": {
+    "storage_computation_last_update": "13416655266071713"
+  },
+  "browser": {
+    "window_placement": {
+      "bottom": 816,
+      "left": 10,
+      "maximized": false,
+      "right": 1061,
+      "top": 10,
+      "work_area_bottom": 824,
+      "work_area_left": 0,
+      "work_area_right": 1536,
+      "work_area_top": 0
+    }
+  },
+  "commerce_daily_metrics_last_update_time": "13416655266062883",
+  "countryid_at_install": 21843,
+  "default_apps_install_state": 3,
+  "domain_diversity": {
+    "last_reporting_timestamp": "13416655266072179",
+    "last_reporting_timestamp_v4": "13416655266072185"
+  },
+  "dual_layer_user_pref_store": {
+    "user_selected_sync_types": []
+  },
+  "enterprise_profile_guid": "8716c675-8b2c-4501-a5b9-ab4eadafb333",
+  "extensions": {
+    "alerts": {
+      "initialized": true
+    },
+    "chrome_url_overrides": {},
+    "install_signature": {
+      "expire_date": "2026-05-22",
+      "ids": [
+        "ghbmnnjooekpmoecnnnilnnbdlolhkhi"
+      ],
+      "invalid_ids": [],
+      "salt": "8KEagQmhfz6Z6KPKRAUliaSF9Wb8HgoEe64LEIW/tnk=",
+      "signature": "SrdmN1iUPxhSo6TTzheB9jTJBsi2I+f8+P8cvmj9ug0QTzTDAowJsTL1lmixdxirNn9K+zytcavqDfkYHO9OYCUrPpEyKUvE8UcsuqMwVMyKcAyoCMULd/nRlGLqMZk1tJh9v27kb8UwWGAU3la64xFQ4rCODyPaWn6wasZl/PHsUdUFP+nIYAF70e60faaDAQLU3gY0xomx7B8OadQUrNhpQgOhSJ/I4zozdzm6Z6uN+y2mlulhoUvAgUKNXKbajHdpALFxAg1Aku882HNAFYmsoO+n5zn2MCyROnwlae2EK/hGHNBm/H/8KoAYdqS1f1/J36nQJcc8QM6eq2I9hw==",
+      "signature_format_version": 2,
+      "timestamp": "13416655270302504"
+    },
+    "last_chrome_version": "145.0.7632.117"
+  },
+  "gaia_cookie": {
+    "changed_time": 1772181666.552878,
+    "hash": "2jmj7l5rSw0yVb/vlWAYkK/YBwk=",
+    "last_list_accounts_binary_data": "",
+    "periodic_report_time_2": "13416655265924206"
+  },
+  "gcm": {
+    "product_category_for_subtypes": "com.chrome.windows"
+  },
+  "google": {
+    "services": {
+      "signin_scoped_device_id": "8b3b730b-e87c-4dd6-bb1e-bf75fd779fb8"
+    }
+  },
+  "in_product_help": {
+    "new_badge": {
+      "Compose": {
+        "feature_enabled_time": "13416655266053405",
+        "show_count": 0,
+        "used_count": 0
+      },
+      "ComposeNudge": {
+        "feature_enabled_time": "13416655266053414",
+        "show_count": 0,
+        "used_count": 0
+      },
+      "ComposeProactiveNudge": {
+        "feature_enabled_time": "13416655266053422",
+        "show_count": 0,
+        "used_count": 0
+      },
+      "GlicAppMenuNewBadge": {
+        "feature_enabled_time": "13416655266053438",
+        "show_count": 0,
+        "used_count": 0
+      },
+      "GlicKeyboardShortcutNewBadge": {
+        "feature_enabled_time": "13416655266053431",
+        "show_count": 0,
+        "used_count": 0
+      },
+      "LensOverlay": {
+        "feature_enabled_time": "13416655266053445",
+        "show_count": 0,
+        "used_count": 0
+      },
+      "PasswordManualFallbackAvailable": {
+        "feature_enabled_time": "13416655266053341",
+        "show_count": 0,
+        "used_count": 0
+      },
+      "SideBySide": {
+        "feature_enabled_time": "13416655266053388",
+        "show_count": 0,
+        "used_count": 0
+      },
+      "SideBySideLinkMenuNewBadge": {
+        "feature_enabled_time": "13416655266053397",
+        "show_count": 0,
+        "used_count": 0
+      }
+    },
+    "recent_session_enabled_time": "13416655266053481",
+    "recent_session_start_times": [
+      "13416655266053481"
+    ],
+    "session_last_active_time": "13416655266053481",
+    "session_number": 2,
+    "session_start_time": "13416655266053481"
+  },
+  "intl": {
+    "selected_languages": "en-US,en"
+  },
+  "invalidation": {
+    "per_sender_registered_for_invalidation": {
+      "1013309121859": {},
+      "947318989803": {}
+    }
+  },
+  "language_model_counters": {
+    "en": 3
+  },
+  "login_detection": {
+    "oauth_signed_in_origins": {
+      "https://allthingsselfie.com": "13416655321661308"
+    }
+  },
+  "media": {
+    "engagement": {
+      "schema_version": 5
+    }
+  },
+  "media_router": {
+    "receiver_id_hash_token": "iJc7mcUq3Nm6H872XtVOGSwAJUN6B1gOQAExGUzLB/XEeGKDUZoRO9sEr37nOUWl2S8p9m3rElKGM6xC+2rPBA=="
+  },
+  "migrated_user_scripts_toggle": true,
+  "ntp": {
+    "compose_button": {
+      "shown_count": 1
+    },
+    "last_shortcuts_staleness_update": "13416655272559835",
+    "num_personal_suggestions": 1
+  },
+  "omnibox": {
+    "shown_count_history_scope_promo": 1
+  },
+  "optimization_guide": {
+    "hintsfetcher": {
+      "hosts_successfully_fetched": {}
+    },
+    "previously_registered_optimization_types": {
+      "ABOUT_THIS_SITE": true,
+      "AUTOFILL_ACTOR_IFRAME_ORIGIN_ALLOWLIST": true,
+      "DIGITAL_CREDENTIALS_LOW_FRICTION": true,
+      "GLIC_ACTION_PAGE_BLOCK": true,
+      "HISTORY_CLUSTERS": true,
+      "LENS_OVERLAY_EDU_ACTION_CHIP_ALLOWLIST": true,
+      "LENS_OVERLAY_EDU_ACTION_CHIP_BLOCKLIST": true,
+      "LOADING_PREDICTOR": true,
+      "MERCHANT_TRUST_SIGNALS_V2": true,
+      "PAGE_ENTITIES": true,
+      "PRICE_INSIGHTS": true,
+      "PRICE_TRACKING": true,
+      "SALIENT_IMAGE": true,
+      "SAVED_TAB_GROUP": true,
+      "SHOPPING_DISCOUNTS": true,
+      "SHOPPING_PAGE_TYPES": true,
+      "V8_COMPILE_HINTS": true
+    }
+  },
+  "password_manager": {
+    "account_store_backup_password_cleaning_last_timestamp": "13416655325937894",
+    "account_store_migrated_to_os_crypt_async": true,
+    "profile_store_backup_password_cleaning_last_timestamp": "13416655325938197",
+    "profile_store_migrated_to_os_crypt_async": true
+  },
+  "privacy_sandbox": {
+    "first_party_sets_data_access_allowed_initialized": true
+  },
+  "profile": {
+    "avatar_index": 26,
+    "background_password_check": {
+      "check_fri_weight": 9,
+      "check_interval": "2592000000000",
+      "check_mon_weight": 6,
+      "check_sat_weight": 6,
+      "check_sun_weight": 6,
+      "check_thu_weight": 9,
+      "check_tue_weight": 9,
+      "check_wed_weight": 9,
+      "next_check_time": "13417124219588756"
+    },
+    "content_settings": {
+      "exceptions": {
+        "3pcd_heuristics_grants": {},
+        "abusive_notification_permissions": {},
+        "access_to_get_all_screens_media_in_session": {},
+        "anti_abuse": {},
+        "app_banner": {},
+        "ar": {},
+        "are_suspicious_notifications_allowlisted_by_user": {},
+        "auto_picture_in_picture": {},
+        "auto_select_certificate": {},
+        "automatic_downloads": {},
+        "automatic_fullscreen": {},
+        "autoplay": {},
+        "background_sync": {},
+        "bluetooth_chooser_data": {},
+        "bluetooth_guard": {},
+        "bluetooth_scanning": {},
+        "camera_pan_tilt_zoom": {},
+        "captured_surface_control": {},
+        "client_hints": {},
+        "clipboard": {},
+        "controlled_frame": {},
+        "cookie_controls_metadata": {
+          "https://[*.]allthingsselfie.com,*": {
+            "last_modified": "13416655321660344",
+            "setting": {}
+          },
+          "https://[*.]invysta-technical.com,*": {
+            "last_modified": "13416655304740293",
+            "setting": {}
+          }
+        },
+        "cookies": {},
+        "direct_sockets": {},
+        "direct_sockets_private_network_access": {},
+        "display_media_system_audio": {},
+        "disruptive_notification_permissions": {},
+        "durable_storage": {},
+        "fedcm_idp_registration": {},
+        "fedcm_idp_signin": {
+          "https://accounts.google.com:443,*": {
+            "last_modified": "13416655266553562",
+            "setting": {
+              "chosen-objects": [
+                {
+                  "idp-origin": "https://accounts.google.com",
+                  "idp-signin-status": false
+                }
+              ]
+            }
+          }
+        },
+        "fedcm_share": {},
+        "file_system_access_chooser_data": {},
+        "file_system_access_extended_permission": {},
+        "file_system_access_restore_permission": {},
+        "file_system_last_picked_directory": {},
+        "file_system_read_guard": {},
+        "file_system_write_guard": {},
+        "formfill_metadata": {},
+        "geolocation": {},
+        "geolocation_with_options": {},
+        "hand_tracking": {},
+        "has_migrated_local_network_access": true,
+        "hid_chooser_data": {},
+        "hid_guard": {},
+        "http_allowed": {},
+        "https_enforced": {},
+        "idle_detection": {},
+        "images": {},
+        "important_site_info": {},
+        "initialized_translations": {},
+        "intent_picker_auto_display": {},
+        "javascript": {},
+        "javascript_jit": {},
+        "javascript_optimizer": {},
+        "keyboard_lock": {},
+        "legacy_cookie_access": {},
+        "legacy_cookie_scope": {},
+        "local_fonts": {},
+        "local_network": {},
+        "local_network_access": {},
+        "loopback_network": {},
+        "media_engagement": {
+          "https://allthingsselfie.com:443,*": {
+            "expiration": "13424431336093536",
+            "last_modified": "13416655336093542",
+            "lifetime": "7776000000000",
+            "setting": {
+              "hasHighScore": false,
+              "lastMediaPlaybackTime": 0,
+              "mediaPlaybacks": 0,
+              "visits": 2
+            }
+          },
+          "https://provider.invysta-technical.com:443,*": {
+            "expiration": "13424431321661380",
+            "last_modified": "13416655321661387",
+            "lifetime": "7776000000000",
+            "setting": {
+              "hasHighScore": false,
+              "lastMediaPlaybackTime": 0,
+              "mediaPlaybacks": 0,
+              "visits": 1
+            }
+          }
+        },
+        "media_stream_camera": {},
+        "media_stream_mic": {},
+        "midi_sysex": {},
+        "mixed_script": {},
+        "nfc_devices": {},
+        "notification_interactions": {},
+        "notification_permission_review": {},
+        "notifications": {},
+        "ondevice_languages_downloaded": {},
+        "password_protection": {},
+        "payment_handler": {},
+        "permission_actions_history": {},
+        "permission_autoblocking_data": {},
+        "permission_autorevocation_data": {},
+        "pointer_lock": {},
+        "popups": {},
+        "protected_media_identifier": {},
+        "protocol_handler": {},
+        "reduced_accept_language": {},
+        "safe_browsing_url_check_data": {},
+        "sensors": {},
+        "serial_chooser_data": {},
+        "serial_guard": {},
+        "site_engagement": {
+          "chrome://newtab/,*": {
+            "last_modified": "13416655272060072",
+            "setting": {
+              "lastEngagementTime": 13416655272060056,
+              "lastShortcutLaunchTime": 0,
+              "pointsAddedToday": 3,
+              "rawScore": 3
+            }
+          },
+          "https://allthingsselfie.com:443,*": {
+            "last_modified": "13416655332493875",
+            "setting": {
+              "lastEngagementTime": 13416655332493774,
+              "lastShortcutLaunchTime": 0,
+              "pointsAddedToday": 3.6,
+              "rawScore": 3.6
+            }
+          },
+          "https://provider.invysta-technical.com:443,*": {
+            "last_modified": "13416655303292526",
+            "setting": {
+              "lastEngagementTime": 13416655303292504,
+              "lastShortcutLaunchTime": 0,
+              "pointsAddedToday": 2.1,
+              "rawScore": 2.1
+            }
+          }
+        },
+        "sound": {},
+        "speaker_selection": {},
+        "ssl_cert_decisions": {},
+        "storage_access": {},
+        "storage_access_header_origin_trial": {},
+        "subresource_filter": {},
+        "subresource_filter_data": {},
+        "suspicious_notification_ids": {},
+        "suspicious_notification_show_original": {},
+        "third_party_storage_partitioning": {},
+        "top_level_storage_access": {},
+        "tracking_protection": {},
+        "unused_site_permissions": {},
+        "usb_chooser_data": {},
+        "usb_guard": {},
+        "vr": {},
+        "web_app_installation": {},
+        "webid_api": {},
+        "webid_auto_reauthn": {},
+        "window_placement": {}
+      },
+      "pref_version": 1
+    },
+    "created_by_version": "145.0.7632.117",
+    "creation_time": "13416655265801275",
+    "default_content_setting_values": {
+      "has_migrated_local_network_access": true
+    },
+    "exit_type": "Normal",
+    "family_member_role": "not_in_family",
+    "last_engagement_time": "13416655332493774",
+    "last_time_obsolete_http_credentials_removed": 1772181725.937987,
+    "last_time_password_store_metrics_reported": 1772181695.926478,
+    "managed": {
+      "locally_parent_approved_extensions": {},
+      "locally_parent_approved_extensions_migration_state": 1
+    },
+    "managed_user_id": "",
+    "name": "Your Chrome",
+    "password_hash_data_list": [],
+    "were_old_google_logins_removed": true
+  },
+  "protection": {
+    "macs": {
+      "account_values": {
+        "browser": {
+          "show_home_button": "ED70A5EC78941362D951372107FF2C8090C044BAEE6027382DBD7DE53D50F858"
+        },
+        "extensions": {
+          "ui": {
+            "developer_mode": "214854E4676D1D894CDC8CF840BD055DE91B9CC8E4FE4B3FA6957C7C4CD34CC8"
+          }
+        },
+        "homepage": "CF995F63F5C489972A3A7F749FC7434C8C6AE7701C5B7C2A49523D3AB80D2072",
+        "homepage_is_newtabpage": "E1AA0DA9BED715EA3F4DDC42CB00700972A54F7FF0E4A838C68FA2B53EB8F5F3",
+        "session": {
+          "restore_on_startup": "A4A10421D3E261EE3DD123AB8A247FAD5FD817C1F6D28531CA926BCBED7D0DA4",
+          "startup_urls": "68BF4EF370DDAD198D1889D9F2602D9DD0C6084ACE755F3874F4510D598DFD1D"
+        }
+      },
+      "browser": {
+        "show_home_button": "6F9C2B024A3EE085ED8E0825595F7532827125711C82AE640760A27B0CFB7030"
+      },
+      "default_search_provider_data": {
+        "template_url_data": "5F2B3B7AD22FE9959C01A36CB56C8B6A8FCCFCAFFE92A1A8BCC223EAD564C06F"
+      },
+      "enterprise_signin": {
+        "policy_recovery_token": "8FA22069D87DE47D616B7BE79EAA3916308D91B73582BC1BD743C12A52399D69"
+      },
+      "extensions": {
+        "install": {
+          "initiallist": "9F5A92A5547DF25228B69587F1AD216A7FC36DBAE71FC438223AB42E22D9DCF8",
+          "initialprovidername": "38CA55EB0585496502CD592D691F4A9B47E3D5108D41D7C5007F73216CFFF857"
+        },
+        "ui": {
+          "developer_mode": "4EDF5A0CF3FF1F2DADF36EEA5DD7A8BD0E44D9AA453EDFB464D9EBCAC8127F66"
+        }
+      },
+      "google": {
+        "services": {
+          "account_id": "025E8F7700788E21918AF15B944A8B244298A99108911E6FAF65E105EEDAD1C2",
+          "last_signed_in_username": "04E5B57358ECB7D2C6433AF43608A3DFE0FFBB13751909531F7EE11DF5830701",
+          "last_username": "08EA67930C9D952A7F90D5C7D57D36CF6AF4B065E8591C01FE28443FDFA3B7AA"
+        }
+      },
+      "homepage": "90054244EA744435FC930D28C073722CB5F7566A36BBF632E419C5776F9023DA",
+      "homepage_is_newtabpage": "D6B71397DA48BC31CE9B3CB48A3CA0B98C8B9A94E2B1DBD49DACB20C4EA84C26",
+      "media": {
+        "cdm": {
+          "origin_data": "038F1C170C1FA18217BFE26CE9818507F4346B27B7467427DEA887E88B357E52"
+        },
+        "storage_id_salt": "65E5FAACE938FCA4F737A57B2E6DC556642CDFAB20F9FDCF8FCC763621E434F9"
+      },
+      "pinned_tabs": "8D1F7456E8312F48EE69F7501C5DA00F261ADFDF69E77E082A3E8CCC20E14790",
+      "prefs": {
+        "preference_reset_time": "23B765C64AFE111E3D8D9906379F0122DA01A2787F62CCE8617262735EF51EA3"
+      },
+      "safebrowsing": {
+        "incidents_sent": "4AE52911F6DF1D3ACA959A471AB47AD647F2943A744651B9A8EA290700FFFA0D"
+      },
+      "schedule_to_flush_to_disk": "F6C39E8B2925362AF5E92ADA917750C1E2FCF7EB86186728BE58EF958D514840",
+      "search_provider_overrides": "745AF8F6CCD4C08CA2AC5EF382414AA20E7B0BE49BECAAF623DCBE4DCB5933A3",
+      "session": {
+        "restore_on_startup": "E1461E675369DE942E12410E516646601F024C71191F63A0BA53F14B55E03E26",
+        "startup_urls": "004E55DE0391076319B147FDF501FA0B9FC50A6AFFF665ACB08A79737472E6AE"
+      }
+    }
+  },
+  "protocol_handler": {
+    "allowed_origin_protocol_pairs": {
+      "https://provider.invysta-technical.com": {
+        "invystaca": true
+      }
+    }
+  },
+  "safe_browsing": {
+    "external_app_redirect_timestamps": {
+      "invystaca": "13416655310565090"
+    }
+  },
+  "safebrowsing": {
+    "event_timestamps": {},
+    "hash_real_time_ohttp_expiration_time": "13416914466633763",
+    "hash_real_time_ohttp_key": "/gAgCYg0txJr8l8l+hvj2rDhGbJx8UJ1Rb/SYQZbbfC4nyEABAABAAI=",
+    "hash_real_time_ohttp_key_fetch_url": "https://safebrowsingohttpgateway.googleapis.com/v1/ohttp/hpkekeyconfig",
+    "metrics_last_log_time": "13416655265",
+    "scout_reporting_enabled_when_deprecated": false
+  },
+  "safety_hub": {
+    "unused_site_permissions_revocation": {
+      "migration_completed": true
+    }
+  },
+  "saved_tab_groups": {
+    "did_enable_shared_tab_groups_in_last_session": false,
+    "specifics_to_data_migration": true
+  },
+  "segmentation_platform": {
+    "client_result_prefs": "ClIKDXNob3BwaW5nX3VzZXISQQo2DQAAAAAQ8taI3IfM6hcaJAocChoNAAAAPxIMU2hvcHBpbmdVc2VyGgVPdGhlchIEEAIYBCADENjZiNyHzOoX",
+    "device_switcher_util": {
+      "result": {
+        "labels": [
+          "NotSynced"
+        ]
+      }
+    },
+    "last_db_compaction_time": "13416537599000000",
+    "uma_in_sql_start_time": "13416655265930922"
+  },
+  "sessions": {
+    "event_log": [
+      {
+        "crashed": false,
+        "time": "13416655265930011",
+        "type": 0
+      },
+      {
+        "did_schedule_command": true,
+        "first_session_service": true,
+        "tab_count": 1,
+        "time": "13416655336076852",
+        "type": 2,
+        "window_count": 1
+      }
+    ],
+    "session_data_status": 3
+  },
+  "settings": {
+    "force_google_safesearch": false
+  },
+  "signin": {
+    "accounts_metadata_dict": {},
+    "allowed": true,
+    "cookie_clear_on_exit_migration_notice_complete": true
+  },
+  "site_search_settings": {
+    "overridden_keywords": []
+  },
+  "spellcheck": {
+    "dictionaries": [
+      "en-US"
+    ],
+    "dictionary": ""
+  },
+  "sync": {
+    "data_type_status_for_sync_to_signin": {
+      "account_setting": false,
+      "ai_thread": false,
+      "app_list": false,
+      "app_settings": false,
+      "apps": false,
+      "arc_package": false,
+      "autofill": false,
+      "autofill_profiles": false,
+      "autofill_valuable": false,
+      "autofill_valuable_metadata": false,
+      "autofill_wallet": false,
+      "autofill_wallet_credential": false,
+      "autofill_wallet_metadata": false,
+      "autofill_wallet_offer": false,
+      "autofill_wallet_usage": false,
+      "bookmarks": false,
+      "collaboration_group": false,
+      "contact_info": false,
+      "contextual_task": false,
+      "cookies": false,
+      "device_info": false,
+      "dictionary": false,
+      "extension_settings": false,
+      "extensions": false,
+      "history": false,
+      "history_delete_directives": false,
+      "incoming_password_sharing_invitation": false,
+      "managed_user_settings": false,
+      "nigori": false,
+      "os_preferences": false,
+      "os_priority_preferences": false,
+      "outgoing_password_sharing_invitation": false,
+      "passwords": false,
+      "plus_address": false,
+      "plus_address_setting": false,
+      "preferences": false,
+      "printers": false,
+      "printers_authorization_servers": false,
+      "priority_preferences": false,
+      "product_comparison": false,
+      "reading_list": false,
+      "saved_tab_group": false,
+      "search_engines": false,
+      "security_events": false,
+      "send_tab_to_self": false,
+      "sessions": false,
+      "shared_comment": false,
+      "shared_tab_group_account_data": false,
+      "shared_tab_group_data": false,
+      "sharing_message": false,
+      "skill": false,
+      "themes": false,
+      "user_consent": false,
+      "user_events": false,
+      "web_apps": false,
+      "webapks": false,
+      "webauthn_credential": false,
+      "wifi_configurations": false,
+      "workspace_desk": false
+    },
+    "encryption_bootstrap_token_per_account_migration_done": true,
+    "feature_status_for_sync_to_signin": 5
+  },
+  "syncing_theme_prefs_migrated_to_non_syncing": true,
+  "toolbar": {
+    "pinned_cast_migration_complete": true,
+    "pinned_chrome_labs_migration_complete": true
+  },
+  "total_passwords_available_for_account": 0,
+  "total_passwords_available_for_profile": 0,
+  "translate_site_blacklist": [],
+  "translate_site_blocklist_with_time": {},
+  "web_apps": {
+    "did_migrate_default_chrome_apps": [
+      "MigrateDefaultChromeAppToWebAppsGSuite",
+      "MigrateDefaultChromeAppToWebAppsNonGSuite"
+    ],
+    "last_preinstall_synchronize_version": "145",
+    "migrated_default_apps": [
+      "aohghmighlieiainnegkcijnfilokake",
+      "aapocclcgogkmnckokdopfmhonfmgoek",
+      "felcaaldnbdncclmgdcncolpebgiejap",
+      "apdfllckaahabafndbhieahigkjlhalf",
+      "pjkljhegncpnkpknbcohdijeoejaedia",
+      "blpcfgokakmgnkcojhhkbfbldkacnbeo"
+    ]
+  },
+  "zerosuggest": {
+    "cachedresults": ")]}'\n[\"\",[\"100 percentile in jee mains\",\"uefa champions league draw\",\"ott releases\",\"perplexity ai computer\",\"motorola android 17 beta india\",\"nasa artemis ii rocket repairs\",\"india vs zimbabwe live t20 world cup\",\"ekaki chapter 5\"],[\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"],[],{\"google:clientdata\":{\"bpc\":false,\"tlw\":false},\"google:groupsinfo\":\"ChoIkk4SFQoRVHJlbmRpbmcgc2VhcmNoZXMoCg\\u003d\\u003d\",\"google:suggestdetail\":[{\"zl\":10002},{\"zl\":10002},{\"zl\":10002},{\"zl\":10002},{\"zl\":10002},{\"zl\":10002},{\"zl\":10002},{\"zl\":10002}],\"google:suggesteventid\":\"1671741512352835861\",\"google:suggestrelevance\":[1257,1256,1255,1254,1253,1252,1251,1250],\"google:suggestsubtypes\":[[3,143,362,308],[3,143,362,308],[3,143,362,308],[3,143,362,308],[3,143,362,308],[3,143,362,308],[3,143,362,308],[3,143,362,308]],\"google:suggesttype\":[\"QUERY\",\"QUERY\",\"QUERY\",\"QUERY\",\"QUERY\",\"QUERY\",\"QUERY\",\"QUERY\"]}]"
+  }
+}

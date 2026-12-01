@@ -1,0 +1,31 @@
+{
+  "registerForm": [
+    {
+      "deviceName": "Automation_Device_case1",
+      "email": "dhwaniak@weblineapps.com",
+      "password": "abc123",
+      "systemUrl": "provider.invysta-technical.com",
+      "launchCode": "1111",
+      "confirmLaunchCode": "1111",
+      "otp": "123456"
+    },
+    {
+      "deviceName": "Automation_Device_case2",
+      "email": "djderasari@weblineapps.com",
+      "password": "abc123",
+      "systemUrl": "provider-new-auth.invysta-technical.com",
+      "launchCode": "111111",
+      "confirmLaunchCode": "111111",
+      "otp": "123456"
+    },
+    {
+      "deviceName": "Automation_Device_case2_google",
+      "email": "pythontech3.wli@gmail.com",
+      "password": "&r@Webp#RnS",
+      "systemUrl": "provider-new-auth.invysta-technical.com",
+      "launchCode": "000000",
+      "confirmLaunchCode": "000000",
+      "otp": "123456"
+    }
+  ]
+}
