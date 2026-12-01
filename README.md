@@ -1,4 +1,4 @@
-# Playwright Testing Framework - JavaScript
+
 
 A complete JavaScript Playwright boilerplate with UI, API, mobile, and database coverage. This framework is ready to use for automation testing with minimal setup required.
 
@@ -1131,3 +1131,6 @@ npm --version
 **Happy Testing! 🚀**
 
 For questions or issues, please refer to the troubleshooting section or check the Playwright documentation.
+=======
+# Desktopapp
+>>>>>>> 3a539d69ee2dd8946ed7f0389cd9c9f9aa12e1d2
